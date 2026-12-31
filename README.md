@@ -43,15 +43,15 @@ SpoProof is an AI-powered forensic platform designed to verify the authenticity 
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (v18 or higher recommended)
+- [Node.js](https://nodejs.org/) (20.19+ on the Node 20 line, or 22.12+; required by the locked Vite version)
 - npm (comes with Node.js)
 
 ### Installation
 
 1. Clone the repository:
    ```bash
-   git clone <repository-url>
-   cd spo-proof
+   git clone https://github.com/Angel-ai1612/gdgc-prototype.git
+   cd gdgc-prototype
    ```
 
 2. Install dependencies:
